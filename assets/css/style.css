@@ -1,0 +1,255 @@
+:root{
+    --bg:#0b1220;
+    --panel:#151f33;
+    --panel2:#1c2740;
+    --border:#2c3b5b;
+    --primary:#4da3ff;
+    --success:#22c55e;
+    --text:#eef3fb;
+    --muted:#9fb3c8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:linear-gradient(180deg,#08101d,#101a2f);
+    color:var(--text);
+    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+    min-height:100vh;
+}
+
+.container-fluid{
+    max-width:1500px;
+    padding:30px;
+}
+
+header h2{
+    font-weight:700;
+}
+
+header small{
+    color:var(--muted);
+}
+
+.dashboard-card{
+    background:rgba(22,33,56,.95);
+    border:1px solid var(--border);
+    border-radius:18px;
+    transition:.25s;
+    overflow:hidden;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+    border-color:var(--primary);
+    box-shadow:0 12px 30px rgba(0,0,0,.35);
+}
+
+.dashboard-card .card-body{
+    padding:24px;
+}
+
+.dashboard-card h6{
+    color:var(--muted);
+    margin-top:18px;
+    font-size:.95rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+}
+
+.dashboard-card h2,
+.dashboard-card h3{
+    font-weight:700;
+    margin-top:8px;
+    color:#ffffff !important;
+}
+
+.card-icon{
+    font-size:2rem;
+    color:var(--primary);
+}
+
+.enterprise-card{
+    margin-top:28px;
+    background:rgba(20,30,50,.96);
+    border:1px solid var(--border);
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.enterprise-card .card-header{
+    background:#182542;
+    border-bottom:1px solid var(--border);
+    color:white;
+    font-weight:600;
+    font-size:1rem;
+    padding:16px 22px;
+}
+
+.enterprise-card .card-header i{
+    color:var(--primary);
+    margin-right:10px;
+}
+
+.enterprise-card .card-body{
+    padding:24px;
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table-dark{
+    --bs-table-bg:transparent;
+    --bs-table-striped-bg:rgba(255,255,255,.02);
+    --bs-table-hover-bg:rgba(77,163,255,.08);
+    --bs-table-border-color:#2d3c5a;
+}
+
+.table thead th{
+    color:#8ec5ff;
+    font-weight:600;
+    border-bottom:2px solid #3b4b70;
+}
+
+.table tbody td{
+    vertical-align:middle;
+}
+
+.pipeline{
+    display:flex;
+    justify-content:space-between;
+    gap:14px;
+    flex-wrap:wrap;
+}
+
+.pipeline div{
+    flex:1;
+    min-width:120px;
+    background:#22304d;
+    border:1px solid #35517d;
+    border-radius:14px;
+    padding:18px 12px;
+    text-align:center;
+    font-weight:600;
+    position:relative;
+    transition:.25s;
+
+    color:#ffffff !important;
+}
+
+.pipeline div:hover{
+    background:#2b3d62;
+    border-color:var(--primary);
+    transform:translateY(-4px);
+}
+
+.pipeline div:not(:last-child)::after{
+    content:"➜";
+    position:absolute;
+    right:-14px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#73b6ff;
+    font-size:1rem;
+}
+
+.btn-outline-primary{
+    border-width:2px;
+    border-radius:12px;
+    padding:14px;
+    transition:.2s;
+}
+
+.btn.btn-outline-primary{
+    color:#ffffff !important;
+    border-color:#4da3ff;
+}
+
+.btn.btn-outline-primary:hover,
+.btn.btn-outline-primary:focus,
+.btn.btn-outline-primary:active{
+    color:#ffffff !important;
+}
+
+.btn-outline-primary:hover{
+    transform:translateY(-3px);
+}
+
+.badge{
+    font-weight:600;
+}
+
+footer{
+    color:var(--muted);
+}
+
+::-webkit-scrollbar{
+    width:10px;
+    height:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38537d;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111a2b;
+}
+
+@media(max-width:992px){
+
+    .container-fluid{
+        padding:18px;
+    }
+
+    .pipeline{
+        flex-direction:column;
+    }
+
+    .pipeline div::after{
+        display:none;
+    }
+
+}
+
+@media(max-width:768px){
+
+    header{
+        text-align:center;
+    }
+
+    header .d-flex{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .dashboard-card{
+        margin-bottom:10px;
+    }
+
+    .enterprise-card .card-body{
+        padding:16px;
+    }
+
+}
+
+.portfolio-meta{
+    margin:8px 0 6px;
+    color:#9fb3c8;
+    font-size:.95rem;
+}
+
+.portfolio-meta strong{
+    color:white;
+}
+
+.portfolio-meta .divider{
+    margin:0 12px;
+    color:#45628f;
+}
